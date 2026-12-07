@@ -1,5 +1,5 @@
 {% set name = "libcurand" %}
-{% set version = "10.4.5.25" %}
+{% set version = "10.4.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -13,10 +13,10 @@
 {% set target_name = "arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "b58397cff0012cf2d143fca148aa7a58831b758cfaf2d4433f35cf267ea9b19b" %}  # [linux64]
-{% set sha256 = "fcf8d0c2fe951547ca128014aa167b1cfc78c3cf40fe5463c02786b480cecdff" %}  # [aarch64]
-{% set sha256 = "4af31d6f7c560a01c3bc6eb565b23eab88c77ab648738596c324d29c1e99d43e" %}  # [win64]
-{% set sha256 = "39495f3b4073236b8ad906ab22c3413192da76885ded7cf9be2d8aab17936f96" %}  # [win and arm64]
+{% set sha256 = "a0032471a9f3ea7b8c04b29c4666fb0e6c4139198334c5ba15943a86806d15cc" %}  # [linux64]
+{% set sha256 = "1a06c1aee1ea6421698917274337a2819eb61c567cf646088464891bea3e872b" %}  # [aarch64]
+{% set sha256 = "6c5bc46f237bc05386e620c6db850ddf6abc01e53fe4a8a381508401e1fd3284" %}  # [win64]
+{% set sha256 = "1501e50d9a355b6cfc2189be39ba82f028e1dde438507f948b80866563cb70f2" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}-split
